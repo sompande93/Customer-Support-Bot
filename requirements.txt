@@ -1,0 +1,14 @@
+langchain
+langgraph
+langchain_text_splitters
+langchain_chroma
+langchain_google_genai
+langchain_community
+chromadb
+fastapi
+uvicorn
+pydantic
+python-dotenv
+tiktoken
+distro
+jsonpointer

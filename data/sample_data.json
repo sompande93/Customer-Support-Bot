@@ -1,0 +1,33 @@
+[
+  {
+    "type": "product",
+    "name": "SmartWatch Pro X",
+    "price": "₹15,999",
+    "features": ["Heart rate", "GPS", "7-day battery", "water resistant 50m"],
+    "warranty": "1 year standard, 2 years extended (₹1,999)"
+  },
+  {
+    "type": "product",
+    "name": "Wireless Earbuds Elite",
+    "price": "₹4,999",
+    "features": ["ANC", "24-hour battery", "Bluetooth 5.2"],
+    "warranty": "6 months"
+  },
+  {
+    "type": "product",
+    "name": "Power Bank Ultra 20000mAh",
+    "price": "₹2,499",
+    "features": ["Fast charging 22.5W", "USB-C & USB-A"],
+    "warranty": "1 year"
+  },
+  {
+    "type": "policy",
+    "category": "Return Policy",
+    "content": "7-day no-questions-asked. Refund in 5-7 business days."
+  },
+  {
+    "type": "info",
+    "category": "Support",
+    "content": "Mon-Sat, 9AM-6PM IST | support@techgear.com"
+  }
+]
